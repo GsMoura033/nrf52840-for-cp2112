@@ -1,0 +1,11 @@
+.pio/
+dist/
+.venv/
+__pycache__/
+.DS_Store
+*.uf2
+*.hex
+*.elf
+*.bin
+*.exe
+*.dll
