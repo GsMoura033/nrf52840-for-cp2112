@@ -86,3 +86,7 @@ O verificador exige que exatamente um simulador com a identificação esperada e
 - [Nordic nRF52840, periférico TWIM](https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/twim.html?section=topic)
 
 Projeto independente, sem afiliação ou certificação da DJI ou da Silicon Labs. Nenhum executável do DJI Battery Killer, DLL de terceiros ou backup de firmware pessoal integra este repositório.
+
+## Licença
+
+O código e a documentação deste repositório estão sob a [licença MIT](LICENSE). As dependências mantêm as suas próprias licenças.
